@@ -7,7 +7,7 @@ from datetime import datetime
 
 # ================= CONFIG =================
 
-TOKEN = "MTQ2ODMwOTMwMTE1OTI2NDUwMg.G-ni75.rEOX2dM5YGtLi__1jc3i6IXre2yVYFLWhTgrD8"
+TOKEN = "MTQ2ODMwOTMwMTE1OTI2NDUwMg.GMUqYT.EP7wXiwmWHOhay0G2O6_kb0xEPsYbD4YBDU6XU"
 CHANNEL_ID = 1468279829878018068  # channel to post updates
 ROLE_ID = None  # set role ID to ping, or None
 
@@ -163,3 +163,4 @@ async def robloxversions(interaction: discord.Interaction):
 # ================= START =================
 
 bot.run(TOKEN)
+
